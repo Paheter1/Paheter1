@@ -23,3 +23,8 @@ I enjoy understanding how software works under the hood — from Python source c
 - Building practical backend development skills with Python.
 - Learning to design, test, and maintain REST APIs.
 - Reading documentation and source
+
+### 🔗 My Previous GitHub Account(I can't access my email)
+
+You can also find my previous projects here:
+[@paheterSorokDva](https://github.com/paheterSorokDva)
