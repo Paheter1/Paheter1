@@ -8,7 +8,7 @@ I enjoy understanding how software works under the hood — from Python source c
 
 ### 🛠️ Tech Stack
 
-**Language:** Python · SQL · TS
+**Language:** Python · SQL · TS · С#(**Unity**)
 
 **Backend:** FastAPI · REST APIs · HTTP
 
