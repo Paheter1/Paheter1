@@ -1,26 +1,25 @@
 # Hi, I'm PAHETER 👋
 
-### Go Backend Developer
+### 🐍 Python Developer | Backend Focus
 
-I'm focused on building backend systems and improving my skills in software engineering, networking and system architecture.
+I'm a Python developer focused on backend engineering, building reliable APIs, and improving my software engineering skills through hands-on projects and open-source contributions.
+
+I enjoy understanding how software works under the hood — from Python source code and HTTP requests to databases, testing, and system architecture.
 
 ### 🛠️ Tech Stack
 
-`Go` · `PostgreSQL` · `Python` · `REST API` · `WebSockets` · `WebRTC` · `Git`
+**Language:** Python
 
-### 🔍 Interested in
+**Backend:** FastAPI · REST APIs · HTTP
 
-- Backend development
-- Distributed systems
-- Networking
-- Concurrency
-- Databases
-- System architecture
-- Security
-- Performance and scalability
+**Databases:** PostgreSQL · SQL
 
-I enjoy building things from scratch, experimenting with different technologies and turning ideas into working software.
+**Testing:** pytest
 
-### 📚 Currently learning
+**Tools:** Git · GitHub · Linux · VS Code
 
-Go backend development, network programming, distributed systems and low-level aspects of modern software architecture.
+### 🚀 What I'm Working On
+
+- Building practical backend development skills with Python.
+- Learning to design, test, and maintain REST APIs.
+- Reading documentation and source
