@@ -25,9 +25,15 @@ I enjoy understanding how software works under the hood — from Python source c
 - Reading documentation and source
 
 ### 🔗 My Previous GitHub Account(I can't access my email)
+These are the public ones; the rest of the repositories are either private or have been deleted.
 
 You can also find my previous projects here:
-1.[@paheterSorokDva](https://github.com/paheterSorokDva)
-2.[@PaheterIcn](https://github.com/PaheterIcn)
-3.[@paheter](https://github.com/paheter)
-4.[@paheterea](https://github.com/paheterea)
+
+**1.** [@paheterSorokDva](https://github.com/paheterSorokDva)
+
+**2.** [@PaheterIcn](https://github.com/PaheterIcn)
+
+**3.** [@paheter](https://github.com/paheter)
+
+**4.** [@paheterea](https://github.com/paheterea)
+
