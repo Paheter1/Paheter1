@@ -27,4 +27,7 @@ I enjoy understanding how software works under the hood — from Python source c
 ### 🔗 My Previous GitHub Account(I can't access my email)
 
 You can also find my previous projects here:
-[@paheterSorokDva](https://github.com/paheterSorokDva)
+1.[@paheterSorokDva](https://github.com/paheterSorokDva)
+2.[@PaheterIcn](https://github.com/PaheterIcn)
+3.[@paheter](https://github.com/paheter)
+4.[@paheterea](https://github.com/paheterea)
